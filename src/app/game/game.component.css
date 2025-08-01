@@ -1,0 +1,31 @@
+main {
+    /* background-color: bisque; */
+    text-align: center;
+}
+
+#board {
+    width: 800px;
+    height: 600px;
+    background-color: cornsilk;
+    margin: 0 auto;
+    border: 2px solid black;
+    position: relative;
+}
+
+#player {
+    background-image: url("/images/sprites/professor.png");
+    background-position: bottom 0 left 0;
+    width: 64px;
+    height: 64px;
+    border: 1px solid red;
+    position: absolute;
+}
+
+.skeleton {
+    background-image: url("/images/sprites/skeleton.png");
+    background-position: bottom 0 left 0;
+    width: 64px;
+    height: 64px;
+    border: 1px solid blue;
+    position: absolute;
+}

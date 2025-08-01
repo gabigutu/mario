@@ -1,0 +1,37 @@
+<main>
+  <h1>Mario</h1>
+
+  <div id="board">
+    <div
+      id="player"
+      [style]="{
+        left: player.posOx + 'px',
+        top: player.posOy + 'px',
+        'background-position':
+          'left ' +
+          player.tileCol * 64 +
+          'px bottom ' +
+          (player.tileRow + 1) * 64 +
+          'px'
+      }"
+    >
+      &nbsp;
+    </div>
+
+    @for (skeleton of skeletons; track skeleton) {
+    <div
+      class="skeleton"
+      [style]="{
+        left: skeleton.posOx + 'px',
+        top: skeleton.posOy + 'px',
+        'background-position':
+          'left ' +
+          skeleton.tileCol * 64 +
+          'px bottom ' +
+          (skeleton.tileRow + 1) * 64 +
+          'px'
+      }"
+    ></div>
+    }
+  </div>
+</main>
